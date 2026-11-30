@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://lx2atr6q5ogi"]
+
+[ext_resource type="PackedScene" uid="uid://dhhardp8urq5k" path="res://Scenes/player.tscn" id="1_s2vkh"]
+[ext_resource type="PackedScene" uid="uid://cb8iejlvuo01a" path="res://Scenes/chest.tscn" id="2_gj185"]
+
+[node name="LEVEL_1" type="Node2D" unique_id=1965218350]
+position = Vector2(103, 105)
+
+[node name="Hamster" parent="." unique_id=176510818 instance=ExtResource("1_s2vkh")]
+
+[node name="Hamster Cam" type="Camera2D" parent="Hamster" unique_id=1009405958]
+
+[node name="chest" parent="." unique_id=545185227 instance=ExtResource("2_gj185")]
+position = Vector2(505, 277)
+scale = Vector2(1.5, 1.5)
