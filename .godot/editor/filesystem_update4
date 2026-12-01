@@ -1,1 +1,4 @@
-res://Scenes/titlescreen.tscn
+res://Scenes/LEVEL_1.tscn
+res://Scenes/player.tscn
+res://Scenes/chest.tscn
+res://Scenes/walnut.tscn
