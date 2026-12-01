@@ -31,12 +31,14 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4jgd3"]
-size = Vector2(69, 70)
+size = Vector2(7, 6.375)
 
 [node name="chestNode" type="Node2D" unique_id=545185227]
 script = ExtResource("1_cjfl1")
 
 [node name="chest" type="AnimatedSprite2D" parent="." unique_id=268043588]
+position = Vector2(50.5, 40.5)
+scale = Vector2(0.17708331, 0.15625)
 sprite_frames = SubResource("SpriteFrames_w7rvw")
 animation = &"open"
 autoplay = "close"
@@ -44,7 +46,7 @@ autoplay = "close"
 [node name="chestArea" type="Area2D" parent="." unique_id=1586531454]
 
 [node name="Chest Shape" type="CollisionShape2D" parent="chestArea" unique_id=620668124]
-position = Vector2(5.5, -3)
+position = Vector2(52, 40)
 shape = SubResource("RectangleShape2D_4jgd3")
 
 [connection signal="body_entered" from="chestArea" to="." method="_on_chest_area_body_entered"]
