@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://cb8iejlvuo01a"]
+
+[ext_resource type="Script" uid="uid://dn6gg14avyer5" path="res://Scripts/chest.gd" id="1_cjfl1"]
+[ext_resource type="Texture2D" uid="uid://bv3k6g2ymppi7" path="res://Assets/tempchest.png" id="1_lyb87"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bagqn"]
+atlas = ExtResource("1_lyb87")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pmguq"]
+atlas = ExtResource("1_lyb87")
+region = Rect2(672, 0, 96, 96)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_w7rvw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bagqn")
+}],
+"loop": 1,
+"name": &"close",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pmguq")
+}],
+"loop": 1,
+"name": &"open",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4jgd3"]
+size = Vector2(69, 70)
+
+[node name="chestNode" type="Node2D" unique_id=545185227]
+script = ExtResource("1_cjfl1")
+
+[node name="chest" type="AnimatedSprite2D" parent="." unique_id=268043588]
+sprite_frames = SubResource("SpriteFrames_w7rvw")
+animation = &"open"
+autoplay = "close"
+
+[node name="chestArea" type="Area2D" parent="." unique_id=1586531454]
+
+[node name="Chest Shape" type="CollisionShape2D" parent="chestArea" unique_id=620668124]
+position = Vector2(5.5, -3)
+shape = SubResource("RectangleShape2D_4jgd3")
+
+[connection signal="body_entered" from="chestArea" to="." method="_on_chest_area_body_entered"]
+[connection signal="body_exited" from="chestArea" to="." method="_on_chest_area_body_exited"]

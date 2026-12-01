@@ -1,2 +1,10 @@
-CharacterBody2D
 AnimatedSprite2D
+Sprite2D
+TextureButton
+Control
+TextureRect
+CollisionShape2D
+Area2D
+Camera2D
+Node2D
+CharacterBody2D
