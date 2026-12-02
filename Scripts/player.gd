@@ -1,7 +1,7 @@
 extends CharacterBody2D
 class_name Player
 
-@export var speed: float = 120.0
+@export var speed: float = 30
 @export var acceleration: float = 0.15
 @export var deceleration: float = 0.2
 
