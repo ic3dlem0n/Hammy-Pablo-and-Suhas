@@ -7,9 +7,11 @@ var player: Player = null
 @onready var chest: AnimatedSprite2D = $chest
 
 func _physics_process(_delta: float) -> void:
+	print("test # 1")
 	check_opened()
 
 func check_opened() -> void:
+	print("test # 2")
 	if in_range and not is_opened and Input.is_action_just_pressed("open"):
 		open_chest()
 
