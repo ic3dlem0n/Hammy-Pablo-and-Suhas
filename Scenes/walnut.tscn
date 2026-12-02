@@ -1,12 +1,14 @@
 [gd_scene format=3 uid="uid://l6wc0nct0chs"]
 
 [ext_resource type="Texture2D" uid="uid://bvwr8imsd4a1b" path="res://Assets/Walnut.png" id="1_jarww"]
+[ext_resource type="Script" path="res://Scripts/walnut.gd" id="2_walnut"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yu7ey"]
 radius = 4.0
 height = 18.0
 
 [node name="Walnut" type="Node2D" unique_id=328860991]
+script = ExtResource("2_walnut")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2079470121]
 position = Vector2(1, -1)
