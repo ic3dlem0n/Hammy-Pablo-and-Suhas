@@ -31,7 +31,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4jgd3"]
-size = Vector2(7, 6.375)
+size = Vector2(15, 13)
 
 [node name="chestNode" type="Node2D" unique_id=545185227]
 script = ExtResource("1_cjfl1")
@@ -46,7 +46,7 @@ autoplay = "close"
 [node name="chestArea" type="Area2D" parent="." unique_id=1586531454]
 
 [node name="Chest Shape" type="CollisionShape2D" parent="chestArea" unique_id=620668124]
-position = Vector2(52, 40)
+position = Vector2(52.5, 40.5)
 shape = SubResource("RectangleShape2D_4jgd3")
 
 [connection signal="body_entered" from="chestArea" to="." method="_on_chest_area_body_entered"]
