@@ -1,4 +1,2 @@
-res://Scenes/LEVEL_1.tscn
-res://Scenes/player.tscn
 res://Scripts/player.gd
-res://Scenes/chest.tscn
+res://Scenes/LEVEL_1.tscn
