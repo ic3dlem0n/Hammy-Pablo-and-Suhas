@@ -4,6 +4,7 @@ class_name Player
 @export var speed: float = 30
 @export var acceleration: float = 0.15
 @export var deceleration: float = 0.2
+@export var fart_distance: float = 20.0
 
 @onready var character: AnimatedSprite2D = $player
 @onready var fart: Sprite2D = $FartNode/FartArea/Fart
@@ -24,11 +25,9 @@ func get_input() -> void:
 	if Input.is_action_pressed("d"):
 		velocity.x = lerp(velocity.x, speed, acceleration)
 		facing_right = true
-		$FartNode.scale.x = 1
 	elif Input.is_action_pressed("a"):
 		velocity.x = lerp(velocity.x, -speed, acceleration)
 		facing_right = false
-		$FartNode.scale.x = -1
 	else:
 		velocity.x = lerp(velocity.x, 0.0, deceleration)
 
@@ -39,7 +38,7 @@ func get_input() -> void:
 	else:
 		velocity.y = lerp(velocity.y, 0.0, deceleration)
 
-	if Input.is_action_just_pressed("attack") and not area.monitoring and abs(velocity.x) >= abs(velocity.y):
+	if Input.is_action_just_pressed("attack") and not area.monitoring:
 		do_fart()
 
 	move_and_slide()
@@ -61,6 +60,11 @@ func update_animations() -> void:
 			character.play("bottom_cycle")
 
 func do_fart() -> void:
+	var side := -1.0 if facing_right else 1.0
+	area.global_position = global_position + Vector2(side * fart_distance, 0.0)
+	fart.flip_h = not facing_right
+	print("facing_right:", facing_right, " | side:", side, " | area_global_x:", area.global_position.x, " | flip_h:", fart.flip_h)
+
 	fart.visible = true
 	area.monitoring = true
 	await get_tree().create_timer(0.35).timeout
