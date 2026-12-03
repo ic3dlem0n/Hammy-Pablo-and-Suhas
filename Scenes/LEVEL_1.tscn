@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://cb8iejlvuo01a" path="res://Scenes/chest.tscn" id="2_gj185"]
 [ext_resource type="Texture2D" uid="uid://d031kahwy30oa" path="res://Assets/Hammytileset1.png" id="3_ww13w"]
 [ext_resource type="PackedScene" uid="uid://l6wc0nct0chs" path="res://Scenes/walnut.tscn" id="4_5uh24"]
+[ext_resource type="PackedScene" uid="uid://beawm4tgfwxg" path="res://Scenes/crystal.tscn" id="5_ndshf"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ww13w"]
 texture = ExtResource("3_ww13w")
@@ -163,11 +164,14 @@ collision_visibility_mode = 1
 
 [node name="Hamster Cam" type="Camera2D" parent="Hamster" unique_id=1009405958]
 position = Vector2(-37, 33)
-zoom = Vector2(6, 6)
+zoom = Vector2(3, 3)
 
-[node name="chest" parent="." unique_id=545185227 instance=ExtResource("2_gj185")]
+[node name="chest" parent="." unique_id=545185227 node_paths=PackedStringArray("crystal") instance=ExtResource("2_gj185")]
 position = Vector2(-134, -76)
 scale = Vector2(4, 4)
+crystal = NodePath("../crystal")
 
 [node name="Walnut" parent="." unique_id=328860991 instance=ExtResource("4_5uh24")]
 position = Vector2(52, -50)
+
+[node name="crystal" parent="." unique_id=1317868229 instance=ExtResource("5_ndshf")]

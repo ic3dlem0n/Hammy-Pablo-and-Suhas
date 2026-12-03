@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://cp340lpi5yie4" path="res://Assets/Hammytileset2.png" id="2_wtagy"]
 [ext_resource type="PackedScene" uid="uid://dhhardp8urq5k" path="res://Scenes/player.tscn" id="3_oq0rk"]
 [ext_resource type="PackedScene" uid="uid://cb8iejlvuo01a" path="res://Scenes/chest.tscn" id="4_xbrre"]
+[ext_resource type="PackedScene" uid="uid://beawm4tgfwxg" path="res://Scenes/crystal.tscn" id="5_wtagy"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s8nj6"]
 texture = ExtResource("1_jx744")
@@ -703,6 +704,10 @@ position = Vector2(-65, -63)
 position = Vector2(-37, 33)
 zoom = Vector2(6, 6)
 
-[node name="chest" parent="." unique_id=545185227 instance=ExtResource("4_xbrre")]
+[node name="chest" parent="." unique_id=545185227 node_paths=PackedStringArray("crystal") instance=ExtResource("4_xbrre")]
 position = Vector2(1521, -223)
 scale = Vector2(4, 4)
+crystal = NodePath("../crystal")
+
+[node name="crystal" parent="." unique_id=1317868229 instance=ExtResource("5_wtagy")]
+position = Vector2(1480, -34)
