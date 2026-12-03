@@ -1,2 +1,7 @@
 res://Scripts/player.gd
 res://Scenes/player.tscn
+res://Scenes/LEVEL_1.tscn
+res://Scenes/level_2.tscn
+res://Scenes/LEVEL_2.tscn
+res://Scenes/level_3.tscn
+res://Scenes/LEVEL_3.tscn
