@@ -1,9 +1,10 @@
 78098b89c88a74ebe8c20117b8754620
 ::res://::1796257672
-::res://Artfiles/::1796257599
-::res://Assets/::1796257641
+::res://Artfiles/::1796265058
+::res://Assets/::1796265050
 fartcloud.png::CompressedTexture2D::1587289903881102362::1796169350::1796169350::1::::<><><>0<>0<>39c793859dfe2d177cd952c8f82f2e97<>res://.godot/imported/fartcloud.png-ab4b1d5f35d60f3ae6cd64b3f4d12044.ctex::
 Hammytileset1.png::CompressedTexture2D::8973382230741175712::1796257550::1796257673::1::::<><><>0<>0<>21d55c5a9a675275ce7b7378e448e86a<>res://.godot/imported/Hammytileset1.png-a474e6193b4368d5d07a85b9006e2da3.ctex::
+Hammytileset2.png::CompressedTexture2D::5885282638041655461::1796265026::1796265159::1::::<><><>0<>0<>6ffc664987bad13cb4fc0ab494548838<>res://.godot/imported/Hammytileset2.png-b8cf2b8c203e21aa31b9cab5f287755b.ctex::
 hamster_cycles.png::CompressedTexture2D::8797979342717394488::1796169350::1796169350::1::::<><><>0<>0<>24c4a3a400d746ce435a05429eab371d<>res://.godot/imported/hamster_cycles.png-cc162454466f747a6034b8ffd4fb1cf5.ctex::
 mainbackground.png::CompressedTexture2D::7938447600110753015::1796169350::1796169350::1::::<><><>0<>0<>02fbc41ad408be3eb06124944f587a6b<>res://.godot/imported/mainbackground.png-3c7f296af552f22785e79e76512074e3.ctex::
 playbuttonp.png::CompressedTexture2D::3346158200789302001::1796169350::1796169350::1::::<><><>0<>0<>87f4cdded8bfc59bb89eadc585b5db71<>res://.godot/imported/playbuttonp.png-76b6bb369adde992bea8593193956520.ctex::
@@ -13,10 +14,12 @@ quitbuttonup.png::CompressedTexture2D::8646775352831514223::1796169350::17961693
 tempchest.png::CompressedTexture2D::3918851864701084772::1796169350::1796169350::1::::<><><>0<>0<>cf2fd244138d4d07bb637cb93f96eee7<>res://.godot/imported/tempchest.png-dbe6de21c621b27ae7ce522eb38d3908.ctex::
 titlecard.png::CompressedTexture2D::7512251110457841128::1796169350::1796169350::1::::<><><>0<>0<>e840a5e4d4f0b5e442c0c3b4078d86b3<>res://.godot/imported/titlecard.png-33c9e40d460416440d26434844d3274b.ctex::
 Walnut.png::CompressedTexture2D::3906894270304429133::1796180073::1796180436::1::::<><><>0<>0<>f38299fb9013331f05a802d5147105b2<>res://.godot/imported/Walnut.png-13e82ace530630c562534ea93331aa51.ctex::
-::res://Scenes/::1796181965
+::res://Scenes/::1796260399
 chest.tscn::PackedScene::4911648046710408936::1796179179::0::1::::<><><>0<>0<><>::uid://dn6gg14avyer5::::res://Scripts/chest.gd<>uid://bv3k6g2ymppi7::::res://Assets/tempchest.png
 LEVEL_1.tscn::PackedScene::821198352802828444::1796179333::0::1::::<><><>0<>0<><>::uid://dhhardp8urq5k::::res://Scenes/player.tscn<>uid://cb8iejlvuo01a::::res://Scenes/chest.tscn<>uid://d031kahwy30oa::::res://Assets/Hammytileset1.png<>uid://l6wc0nct0chs::::res://Scenes/walnut.tscn
 player.tscn::PackedScene::7665065141589231598::1796179179::0::1::::<><><>0<>0<><>::uid://dlgh5fqbqt22s::::res://Scripts/player.gd<>uid://dxl2o1evgvo37::::res://Assets/hamster_cycles.png<>uid://wu5oylg4xik5::::res://Assets/fartcloud.png
+level_2.tscn::PackedScene::2713702434414230643::1796260399::0::1::::<><><>0<>0<><>::uid://d031kahwy30oa::::res://Assets/Hammytileset1.png<>uid://dhhardp8urq5k::::res://Scenes/player.tscn
+level_3.tscn::PackedScene::2418172698560243281::1796260290::0::1::::<><><>0<>0<><>::
 titlescreen.tscn::PackedScene::1435424233320148137::1796169350::0::1::::<><><>0<>0<><>::uid://dldpcpn4p6gih::::res://Assets/mainbackground.png<>uid://q8xqslq7blk4::::res://Scripts/titlescreen.gd<>uid://dfa8xcbmw4a77::::res://Assets/titlecard.png<>uid://bgarqaxn16cna::::res://Assets/playbuttonup.png<>uid://bnw50bu0t34cj::::res://Assets/playbuttonp.png<>uid://dvgtekr3rw84r::::res://Assets/quitbuttonup.png<>uid://cvypxpdahb0tt::::res://Assets/quitbuttonp.png<>uid://dxl2o1evgvo37::::res://Assets/hamster_cycles.png
 walnut.tscn::PackedScene::837413669106338688::1796210336::0::1::::<><><>0<>0<><>::uid://bvwr8imsd4a1b::::res://Assets/Walnut.png<>res://Scripts/walnut.gd
 ::res://Scripts/::1796182119
