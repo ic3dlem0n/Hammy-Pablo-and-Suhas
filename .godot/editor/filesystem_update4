@@ -1,4 +1,1 @@
-res://Scripts/player.gd
-res://Scenes/LEVEL_1.tscn
-res://Scripts/chest.gd
-res://Scripts/walnut.gd
+res://Scenes/level_2.tscn
