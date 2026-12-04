@@ -1,7 +1,8 @@
-res://portal.tscn
-res://portal.gd
-res://Scenes/portal.tscn
+res://Scenes/node_2d.tscn
+res://Scenes/level_3.tscn
 res://Scenes/LEVEL_1.tscn
-res://Scenes/level_1.tscn
+res://Scenes/level_4.tscn
+res://Scenes/level_5.tscn
+res://Scenes/player.tscn
+res://Scenes/level_2.tscn
 res://Scripts/crystal.gd
-res://Scripts/portal.gd
