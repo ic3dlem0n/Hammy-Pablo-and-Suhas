@@ -1,6 +1,2 @@
-res://Scripts/crystal.gd
-res://Scenes/crystal.tscn
-res://Scripts/chest.gd
-res://Scenes/LEVEL_1.tscn
-res://Scenes/LEVEL_2.tscn
-res://Scenes/LEVEL_3.tscn
+res://Scenes/node_2d.tscn
+res://Scenes/level_3.tscn
