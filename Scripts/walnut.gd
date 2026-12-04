@@ -1,3 +1,4 @@
+
 extends Node2D
 
 func _ready() -> void:
@@ -5,5 +6,6 @@ func _ready() -> void:
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	if body is Player:
-		body.speed = body.speed + 30
+		TRACKER.speed = TRACKER.speed + 30
+		body.speed = TRACKER.speed
 		queue_free()

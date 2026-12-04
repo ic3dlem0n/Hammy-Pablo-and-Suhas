@@ -1,7 +1,7 @@
 extends CharacterBody2D
 class_name Player
 
-@export var speed: float = 30
+@export var speed: float = TRACKER.speed
 @export var acceleration: float = 0.15
 @export var deceleration: float = 0.2
 @export var fart_distance: float = 20.0
@@ -13,11 +13,13 @@ class_name Player
 var facing_right: bool = true
 
 func _ready() -> void:
+	speed = TRACKER.speed
 	fart.visible = false
 	area.monitoring = false
 	area.body_entered.connect(_on_fart_area_body_entered)
 
 func _physics_process(_delta: float) -> void:
+	print("Hamster speed: ", TRACKER.speed)
 	get_input()
 	update_animations()
 
