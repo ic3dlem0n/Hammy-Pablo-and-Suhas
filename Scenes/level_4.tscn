@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://cp340lpi5yie4" path="res://Assets/Hammytileset2.png" id="2_wi344"]
 [ext_resource type="PackedScene" uid="uid://dhhardp8urq5k" path="res://Scenes/player.tscn" id="3_f6i20"]
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dvrgg"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kdkq3"]
 texture = ExtResource("1_kdkq3")
 0:2/0 = 0
 1:2/0 = 0
@@ -35,7 +35,7 @@ texture = ExtResource("1_kdkq3")
 
 [sub_resource type="TileSet" id="TileSet_wk15n"]
 physics_layer_0/collision_layer = 1
-sources/0 = SubResource("TileSetAtlasSource_dvrgg")
+sources/0 = SubResource("TileSetAtlasSource_kdkq3")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5a8oa"]
 texture = ExtResource("2_wi344")
