@@ -4,6 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://b6ludpys5hkrs" path="res://Assets/Hammytileset3.png" id="2_ip5ew"]
 [ext_resource type="Texture2D" uid="uid://cp340lpi5yie4" path="res://Assets/Hammytileset2.png" id="3_hproo"]
 [ext_resource type="PackedScene" uid="uid://dhhardp8urq5k" path="res://Scenes/player.tscn" id="4_ip5ew"]
+[ext_resource type="PackedScene" uid="uid://cb8iejlvuo01a" path="res://Scenes/chest.tscn" id="5_hproo"]
+[ext_resource type="PackedScene" uid="uid://beawm4tgfwxg" path="res://Scenes/crystal.tscn" id="6_26dk1"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_26dk1"]
 texture = ExtResource("1_ihmlp")
@@ -3206,3 +3208,11 @@ tile_set = SubResource("TileSet_gi21v")
 
 [node name="Hamster" parent="." unique_id=176510818 instance=ExtResource("4_ip5ew")]
 position = Vector2(93, 16)
+
+[node name="chest" parent="." unique_id=545185227 node_paths=PackedStringArray("crystal") instance=ExtResource("5_hproo")]
+position = Vector2(-37, 3707)
+scale = Vector2(4, 4)
+crystal = NodePath("")
+
+[node name="crystal" parent="." unique_id=1317868229 instance=ExtResource("6_26dk1")]
+position = Vector2(88, 3815)
