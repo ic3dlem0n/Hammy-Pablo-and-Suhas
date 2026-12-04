@@ -7,3 +7,4 @@ func _on_crystal_area_body_entered(body: Node2D) -> void:
 		if portal != null:
 			portal.open_portal()
 		queue_free()
+		
