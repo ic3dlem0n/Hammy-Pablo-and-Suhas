@@ -139,7 +139,7 @@ tile_map_data = PackedByteArray("AAD4//v/AAAGAAEAAAAFAPz/AAAGAAEAAAD6/wYAAAAGAAE
 tile_set = SubResource("TileSet_12dkd")
 
 [node name="borders" type="TileMapLayer" parent="." unique_id=596118199]
-tile_map_data = PackedByteArray("AABOAAgAAAAGAAcAAFBPAAcAAAAHAAcAAABOAAcAAAAHAAcAAABPAAgAAAAGAAcAAFD5/wMAAAAHAAcAAAD6//z/AAAHAAcAAAAEAAEAAAAHAAcAAAAMAPv/AAAHAAcAAAAZAAAAAAAHAAcAAAAhAPv/AAAHAAcAAAAuAAUAAAAHAAcAAABEAAQAAAAHAAcAAAA6APv/AAAHAAcAAABPAPz/AAAHAAcAAAA=")
+tile_map_data = PackedByteArray("AAD5/wMAAAAHAAcAAAD6//z/AAAHAAcAAAAEAAEAAAAHAAcAAAAMAPv/AAAHAAcAAAAZAAAAAAAHAAcAAAAhAPv/AAAHAAcAAAAuAAUAAAAHAAcAAABEAAQAAAAHAAcAAAA6APv/AAAHAAcAAABPAPz/AAAHAAcAAAAWAAAAAAAHAAcAAAAXAAAAAAAGAAcAAAAXAAEAAAAGAAcAAAAWAAEAAAAHAAcAAAA=")
 tile_set = SubResource("TileSet_y85cb")
 collision_visibility_mode = 1
 
@@ -150,7 +150,7 @@ position = Vector2(-37, 33)
 zoom = Vector2(3, 3)
 
 [node name="Chest" parent="." unique_id=545185227 node_paths=PackedStringArray("crystal") instance=ExtResource("3_7ygkd")]
-position = Vector2(1053, -36)
+position = Vector2(158, -145)
 scale = Vector2(4, 4)
 crystal = NodePath("../crystal")
 
