@@ -150,3 +150,7 @@ texture = ExtResource("3_6t5aa")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="FartNode/FartArea" unique_id=434327481]
 shape = SubResource("CircleShape2D_y85cb")
+
+[node name="Hamster Cam" type="Camera2D" parent="." unique_id=1946263840]
+position = Vector2(1, -1)
+zoom = Vector2(5, 5)
