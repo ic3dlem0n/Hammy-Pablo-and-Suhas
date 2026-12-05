@@ -5,6 +5,8 @@
 [ext_resource type="PackedScene" uid="uid://cb8iejlvuo01a" path="res://Scenes/chest.tscn" id="3_helb0"]
 [ext_resource type="PackedScene" uid="uid://beawm4tgfwxg" path="res://Scenes/crystal.tscn" id="4_gqpvc"]
 [ext_resource type="PackedScene" uid="uid://b331dhjrt60ip" path="res://Scenes/portal.tscn" id="5_rkygx"]
+[ext_resource type="PackedScene" uid="uid://dhhardp8urq5k" path="res://Scenes/player.tscn" id="6_gqpvc"]
+[ext_resource type="PackedScene" uid="uid://l6wc0nct0chs" path="res://Scenes/walnut.tscn" id="7_rkygx"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_67u3v"]
 texture = ExtResource("1_d0oas")
@@ -1214,10 +1216,18 @@ tile_set = SubResource("TileSet_12dkd")
 [node name="Chest" parent="." unique_id=545185227 node_paths=PackedStringArray("crystal") instance=ExtResource("3_helb0")]
 position = Vector2(-263, -4372)
 scale = Vector2(4, 4)
-crystal = NodePath("")
+crystal = NodePath("../crystal")
 
-[node name="crystal" parent="." unique_id=1317868229 instance=ExtResource("4_gqpvc")]
+[node name="crystal" parent="." unique_id=1317868229 node_paths=PackedStringArray("portal") instance=ExtResource("4_gqpvc")]
 position = Vector2(-59, -4288)
+portal = NodePath("../portal")
 
 [node name="portal" parent="." unique_id=1779306824 instance=ExtResource("5_rkygx")]
 position = Vector2(52, -4328)
+next_level = "res://Scenes/level_7.tscn"
+
+[node name="Hamster" parent="." unique_id=176510818 instance=ExtResource("6_gqpvc")]
+position = Vector2(17, -40)
+
+[node name="Walnut" parent="." unique_id=328860991 instance=ExtResource("7_rkygx")]
+position = Vector2(12, -106)
