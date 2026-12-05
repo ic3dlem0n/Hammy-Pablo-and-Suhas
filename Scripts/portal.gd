@@ -1,5 +1,18 @@
-extends Node2D 
+extends Node2D
 
-@onready var portal : AnimatedSprite2D = $"portal area/portal sprite"
-func open_portal():
+@export_file("*.tscn") var next_level: String
+
+@onready var portal: AnimatedSprite2D = $"portal area/portal sprite"
+
+var is_open: bool = false
+
+func _ready() -> void:
+	portal.play("off")
+
+func open_portal() -> void:
+	is_open = true
 	portal.play("on")
+
+func _on_portal_area_body_entered(body: Node2D) -> void:
+	if is_open and body is Player and next_level != "":
+		get_tree().change_scene_to_file(next_level)

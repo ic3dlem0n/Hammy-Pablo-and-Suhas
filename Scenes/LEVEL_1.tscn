@@ -171,7 +171,7 @@ scale = Vector2(4, 4)
 crystal = NodePath("../crystal")
 
 [node name="Walnut" parent="." unique_id=328860991 instance=ExtResource("5_chwpn")]
-position = Vector2(-155, 28)
+position = Vector2(-128, 27)
 
 [node name="crystal" parent="." unique_id=1317868229 node_paths=PackedStringArray("portal") instance=ExtResource("6_af3po")]
 position = Vector2(9, 25)
@@ -179,6 +179,7 @@ portal = NodePath("../portal")
 
 [node name="portal" parent="." unique_id=1779306824 instance=ExtResource("7_lsmp6")]
 position = Vector2(103, -67)
+next_level = "res://Scenes/level_2.tscn"
 
 [node name="Walnut2" parent="." unique_id=1247016014 instance=ExtResource("5_chwpn")]
 position = Vector2(13, 4)
