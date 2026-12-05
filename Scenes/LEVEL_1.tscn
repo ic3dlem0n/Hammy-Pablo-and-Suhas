@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://lx2atr6q5ogi"]
 
-[ext_resource type="Script" uid="uid://vlyeburw0csv" path="res://Scenes/level_1.gd" id="1_evi0p"]
+[ext_resource type="Script" uid="uid://vlyeburw0csv" path="res://Scripts/level_1.gd" id="1_evi0p"]
 [ext_resource type="Texture2D" uid="uid://d031kahwy30oa" path="res://Assets/Hammytileset1.png" id="2_lsmp6"]
 [ext_resource type="PackedScene" uid="uid://dhhardp8urq5k" path="res://Scenes/player.tscn" id="3_xrdnt"]
 [ext_resource type="PackedScene" uid="uid://cb8iejlvuo01a" path="res://Scenes/chest.tscn" id="4_wrinw"]
