@@ -19,7 +19,6 @@ func _ready() -> void:
 	area.body_entered.connect(_on_fart_area_body_entered)
 
 func _physics_process(_delta: float) -> void:
-	print("Hamster speed: ", TRACKER.speed)
 	get_input()
 	update_animations()
 
