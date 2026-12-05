@@ -4,7 +4,6 @@
 [ext_resource type="Texture2D" uid="uid://d031kahwy30oa" path="res://Assets/Hammytileset1.png" id="2_lsmp6"]
 [ext_resource type="PackedScene" uid="uid://dhhardp8urq5k" path="res://Scenes/player.tscn" id="3_xrdnt"]
 [ext_resource type="PackedScene" uid="uid://cb8iejlvuo01a" path="res://Scenes/chest.tscn" id="4_wrinw"]
-[ext_resource type="PackedScene" uid="uid://l6wc0nct0chs" path="res://Scenes/walnut.tscn" id="5_chwpn"]
 [ext_resource type="PackedScene" uid="uid://beawm4tgfwxg" path="res://Scenes/crystal.tscn" id="6_af3po"]
 [ext_resource type="PackedScene" uid="uid://b331dhjrt60ip" path="res://Scenes/portal.tscn" id="7_lsmp6"]
 
@@ -170,9 +169,6 @@ position = Vector2(-199, 2)
 position = Vector2(-134, -76)
 scale = Vector2(4, 4)
 crystal = NodePath("../crystal")
-
-[node name="Walnut" parent="." unique_id=328860991 instance=ExtResource("5_chwpn")]
-position = Vector2(-89, 15)
 
 [node name="crystal" parent="." unique_id=1317868229 node_paths=PackedStringArray("portal") instance=ExtResource("6_af3po")]
 position = Vector2(-39, -95)

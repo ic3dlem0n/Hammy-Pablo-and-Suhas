@@ -6,6 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://dhhardp8urq5k" path="res://Scenes/player.tscn" id="4_ip5ew"]
 [ext_resource type="PackedScene" uid="uid://cb8iejlvuo01a" path="res://Scenes/chest.tscn" id="5_hproo"]
 [ext_resource type="PackedScene" uid="uid://beawm4tgfwxg" path="res://Scenes/crystal.tscn" id="6_26dk1"]
+[ext_resource type="PackedScene" uid="uid://l6wc0nct0chs" path="res://Scenes/walnut.tscn" id="7_mb3x2"]
+[ext_resource type="PackedScene" uid="uid://b331dhjrt60ip" path="res://Scenes/portal.tscn" id="8_02esc"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_26dk1"]
 texture = ExtResource("1_ihmlp")
@@ -3216,3 +3218,9 @@ crystal = NodePath("")
 
 [node name="crystal" parent="." unique_id=1317868229 instance=ExtResource("6_26dk1")]
 position = Vector2(88, 3815)
+
+[node name="Walnut" parent="." unique_id=328860991 instance=ExtResource("7_mb3x2")]
+position = Vector2(41, 213)
+
+[node name="portal" parent="." unique_id=1779306824 instance=ExtResource("8_02esc")]
+position = Vector2(77, 3972)
