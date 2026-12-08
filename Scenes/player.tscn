@@ -126,6 +126,7 @@ animations = [{
 radius = 16.03122
 
 [node name="Hamster" type="CharacterBody2D" unique_id=176510818]
+collision_mask = 3
 script = ExtResource("1_cvnsp")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1164174568]
@@ -142,6 +143,7 @@ frame_progress = 0.17669965
 [node name="FartNode" type="Node2D" parent="." unique_id=1373882301]
 
 [node name="FartArea" type="Area2D" parent="FartNode" unique_id=611937494]
+collision_mask = 2
 monitoring = false
 
 [node name="Fart" type="Sprite2D" parent="FartNode/FartArea" unique_id=2021647932]

@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://bnmkv3rw2filb"]
+
+[ext_resource type="Texture2D" uid="uid://8i8uquolodus" path="res://Assets/antenemy.png" id="1_0lfts"]
+[ext_resource type="Script" uid="uid://dsmi7d50dqcoc" path="res://Scripts/antenemy.gd" id="1_y4vmp"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_y4vmp"]
+radius = 59.008472
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_58kdm"]
+size = Vector2(25.5, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xdvl6"]
+atlas = ExtResource("1_0lfts")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0547m"]
+atlas = ExtResource("1_0lfts")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_12dkd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xdvl6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0547m")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Antenemy" type="CharacterBody2D" unique_id=965295574 groups=["enemies"]]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("1_y4vmp")
+
+[node name="DetectionArea" type="Area2D" parent="." unique_id=531108485]
+collision_layer = 2
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea" unique_id=327876506]
+shape = SubResource("CircleShape2D_y4vmp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=140432307]
+position = Vector2(-0.75, 2)
+shape = SubResource("RectangleShape2D_58kdm")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1843478152]
+position = Vector2(-2.0000014, 3.000001)
+scale = Vector2(0.6875, 0.625)
+sprite_frames = SubResource("SpriteFrames_12dkd")
+frame_progress = 0.69300765
+
+[connection signal="body_entered" from="DetectionArea" to="." method="_on_detection_area_body_entered"]
+[connection signal="body_exited" from="DetectionArea" to="." method="_on_detection_area_body_exited"]

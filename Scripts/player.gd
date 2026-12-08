@@ -59,7 +59,7 @@ func update_animations() -> void:
 			character.play("top_cycle")
 		else:
 			character.play("bottom_cycle")
-
+#fart positioning
 func do_fart() -> void:
 	var side := -1.0 if facing_right else 1.0
 	area.global_position = global_position + Vector2(side * fart_distance, 0.0)
@@ -71,7 +71,7 @@ func do_fart() -> void:
 	await get_tree().create_timer(0.35).timeout
 	fart.visible = false
 	area.monitoring = false
-
+#vaporize enemies
 func _on_fart_area_body_entered(body: Node) -> void:
-	if body.is_in_group("enemies") and body.has_method("take_damage"):
-		body.take_damage(1)
+	if body.is_in_group("enemies"):
+		body.queue_free()

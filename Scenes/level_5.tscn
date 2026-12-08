@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://b6ludpys5hkrs" path="res://Assets/Hammytileset3.png" id="2_ip5ew"]
 [ext_resource type="Texture2D" uid="uid://cp340lpi5yie4" path="res://Assets/Hammytileset2.png" id="3_hproo"]
 [ext_resource type="PackedScene" uid="uid://dhhardp8urq5k" path="res://Scenes/player.tscn" id="4_ip5ew"]
+[ext_resource type="PackedScene" uid="uid://dkd6efwnmf73f" path="res://Scenes/Enemy.tscn" id="5_gfyxx"]
 [ext_resource type="PackedScene" uid="uid://cb8iejlvuo01a" path="res://Scenes/chest.tscn" id="5_hproo"]
 [ext_resource type="PackedScene" uid="uid://beawm4tgfwxg" path="res://Scenes/crystal.tscn" id="6_26dk1"]
 [ext_resource type="PackedScene" uid="uid://l6wc0nct0chs" path="res://Scenes/walnut.tscn" id="7_mb3x2"]
@@ -3210,6 +3211,21 @@ tile_set = SubResource("TileSet_gi21v")
 
 [node name="Hamster" parent="." unique_id=176510818 instance=ExtResource("4_ip5ew")]
 position = Vector2(93, 16)
+
+[node name="Enemy" parent="." unique_id=327656815 instance=ExtResource("5_gfyxx")]
+position = Vector2(255, 76)
+
+[node name="Enemy2" parent="." unique_id=2087739897 instance=ExtResource("5_gfyxx")]
+position = Vector2(105, 688)
+
+[node name="Enemy3" parent="." unique_id=141174743 instance=ExtResource("5_gfyxx")]
+position = Vector2(-55, 1786)
+
+[node name="Enemy4" parent="." unique_id=949449081 instance=ExtResource("5_gfyxx")]
+position = Vector2(90, 2461)
+
+[node name="Enemy5" parent="." unique_id=1091671639 instance=ExtResource("5_gfyxx")]
+position = Vector2(48, 3958)
 
 [node name="chest" parent="." unique_id=545185227 node_paths=PackedStringArray("crystal") instance=ExtResource("5_hproo")]
 position = Vector2(-37, 3707)

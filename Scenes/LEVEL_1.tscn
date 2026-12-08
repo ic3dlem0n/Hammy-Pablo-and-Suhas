@@ -1,8 +1,9 @@
 [gd_scene format=4 uid="uid://lx2atr6q5ogi"]
 
-[ext_resource type="Script" uid="uid://vlyeburw0csv" path="res://Scripts/level_1.gd" id="1_evi0p"]
+[ext_resource type="Script" path="res://Scenes/level_1.gd" id="1_evi0p"]
 [ext_resource type="Texture2D" uid="uid://d031kahwy30oa" path="res://Assets/Hammytileset1.png" id="2_lsmp6"]
 [ext_resource type="PackedScene" uid="uid://dhhardp8urq5k" path="res://Scenes/player.tscn" id="3_xrdnt"]
+[ext_resource type="PackedScene" uid="uid://bnmkv3rw2filb" path="res://Scenes/antenemy.tscn" id="4_piy5w"]
 [ext_resource type="PackedScene" uid="uid://cb8iejlvuo01a" path="res://Scenes/chest.tscn" id="4_wrinw"]
 [ext_resource type="PackedScene" uid="uid://l6wc0nct0chs" path="res://Scenes/walnut.tscn" id="5_chwpn"]
 [ext_resource type="PackedScene" uid="uid://beawm4tgfwxg" path="res://Scenes/crystal.tscn" id="6_af3po"]
@@ -164,6 +165,9 @@ tile_set = SubResource("TileSet_w7rvw")
 
 [node name="Hamster" parent="." unique_id=176510818 instance=ExtResource("3_xrdnt")]
 position = Vector2(-199, 51)
+
+[node name="Antenemy" parent="." unique_id=965295574 instance=ExtResource("4_piy5w")]
+position = Vector2(-60, -34)
 
 [node name="chest" parent="." unique_id=545185227 node_paths=PackedStringArray("crystal") instance=ExtResource("4_wrinw")]
 position = Vector2(-134, -76)

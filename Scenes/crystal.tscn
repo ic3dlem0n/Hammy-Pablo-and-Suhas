@@ -6,6 +6,26 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_y85cb"]
 radius = 12.0
 
+[sub_resource type="Gradient" id="Gradient_vacj6"]
+offsets = PackedFloat32Array(0, 0.28688523, 0.6229508, 0.7991803, 0.9303279, 0.9918033, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.87318987, 0.87318987, 0.87318987, 1, 0.800683, 0.800683, 0.800683, 1, 0.7281762, 0.7281762, 0.7281762, 1, 0.60952866, 0.60952866, 0.60952866, 1, 0.352459, 0.352459, 0.352459, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_546p8"]
+gradient = SubResource("Gradient_vacj6")
+use_hdr = true
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_mfrgv"]
+particle_flag_disable_z = true
+emission_shape_scale = Vector3(10, 20, 10)
+emission_shape = 1
+emission_sphere_radius = 1.0
+spread = 180.0
+gravity = Vector3(0, 5, 1)
+color = Color(0.76694536, 0.9522714, 0.99999994, 1)
+color_initial_ramp = SubResource("GradientTexture1D_546p8")
+hue_variation_min = -2.2351742e-08
+hue_variation_max = -2.2351742e-08
+
 [node name="crystal" type="Node2D" unique_id=1317868229]
 script = ExtResource("1_vacj6")
 
@@ -19,5 +39,13 @@ texture = ExtResource("2_mfrgv")
 [node name="crystal shape" type="CollisionShape2D" parent="crystalArea" unique_id=1486397021]
 position = Vector2(42, 33)
 shape = SubResource("CircleShape2D_y85cb")
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=1336505937]
+position = Vector2(41, 32)
+amount = 2
+lifetime = 1.95
+speed_scale = 0.63
+randomness = 0.23
+process_material = SubResource("ParticleProcessMaterial_mfrgv")
 
 [connection signal="body_entered" from="crystalArea" to="." method="_on_crystal_area_body_entered"]
