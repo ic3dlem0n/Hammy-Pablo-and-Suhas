@@ -1,11 +1,12 @@
+GPUParticles2D
+AnimatedSprite2D
+CharacterBody2D
 TileMapLayer
 CollisionShape2D
 Area2D
-AnimatedSprite2D
 Sprite2D
 TextureButton
 Control
 TextureRect
 Camera2D
 Node2D
-CharacterBody2D

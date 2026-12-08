@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://d031kahwy30oa" path="res://Assets/Hammytileset1.png" id="1_fqnnb"]
 [ext_resource type="PackedScene" uid="uid://dhhardp8urq5k" path="res://Scenes/player.tscn" id="2_ktfsb"]
 [ext_resource type="PackedScene" uid="uid://cb8iejlvuo01a" path="res://Scenes/chest.tscn" id="3_7ygkd"]
+[ext_resource type="PackedScene" uid="uid://bnmkv3rw2filb" path="res://Scenes/antenemy.tscn" id="3_055b2"]
 [ext_resource type="PackedScene" uid="uid://beawm4tgfwxg" path="res://Scenes/crystal.tscn" id="4_ktfsb"]
 [ext_resource type="PackedScene" uid="uid://l6wc0nct0chs" path="res://Scenes/walnut.tscn" id="5_7ygkd"]
 [ext_resource type="PackedScene" uid="uid://b331dhjrt60ip" path="res://Scenes/portal.tscn" id="6_cggpd"]
@@ -140,11 +141,16 @@ tile_map_data = PackedByteArray("AAD4//v/AAAGAAEAAAAFAPz/AAAGAAEAAAD6/wYAAAAGAAE
 tile_set = SubResource("TileSet_12dkd")
 
 [node name="borders" type="TileMapLayer" parent="." unique_id=596118199]
-tile_map_data = PackedByteArray("AAD5/wMAAAAHAAcAAAD6//z/AAAHAAcAAAAEAAEAAAAHAAcAAAAMAPv/AAAHAAcAAAAZAAAAAAAHAAcAAAAhAPv/AAAHAAcAAAAuAAUAAAAHAAcAAABEAAQAAAAHAAcAAAA6APv/AAAHAAcAAABPAPz/AAAHAAcAAAAWAAAAAAAHAAcAAAAXAAAAAAAGAAcAAAAXAAEAAAAGAAcAAAAWAAEAAAAHAAcAAAA=")
+tile_map_data = PackedByteArray("AAD5/wMAAAAHAAcAAAAMAPv/AAAHAAcAAAAZAAAAAAAHAAcAAAAhAPv/AAAHAAcAAABEAAQAAAAHAAcAAABPAPz/AAAHAAcAAAAWAAAAAAAHAAcAAAAXAAAAAAAGAAcAAAAXAAEAAAAGAAcAAAAWAAEAAAAHAAcAAAA=")
 tile_set = SubResource("TileSet_y85cb")
-collision_visibility_mode = 1
 
 [node name="Hamster" parent="." unique_id=176510818 instance=ExtResource("2_ktfsb")]
+
+[node name="Antenemy" parent="." unique_id=965295574 instance=ExtResource("3_055b2")]
+position = Vector2(107, 61)
+
+[node name="Antenemy2" parent="." unique_id=1644539739 instance=ExtResource("3_055b2")]
+position = Vector2(624, -8)
 
 [node name="Chest" parent="." unique_id=545185227 node_paths=PackedStringArray("crystal") instance=ExtResource("3_7ygkd")]
 position = Vector2(158, -145)

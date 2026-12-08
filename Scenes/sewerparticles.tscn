@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://0457rgqxh01"]
+
+[sub_resource type="Gradient" id="Gradient_vpiqr"]
+offsets = PackedFloat32Array(0, 0.024590164, 0.23360656, 0.5532787, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.40169153, 0.40169153, 0.40169153, 1, 0.6188221, 0.6188221, 0.6188221, 1, 0.8032787, 0.8032787, 0.8032787, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_vpiqr"]
+gradient = SubResource("Gradient_vpiqr")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_b2y1e"]
+particle_flag_disable_z = true
+emission_shape_scale = Vector3(10, 20, 10)
+emission_shape = 1
+emission_sphere_radius = 1.0
+spread = 180.0
+gravity = Vector3(0, 5, 1)
+color = Color(0.45946914, 0.52286375, 0, 1)
+color_ramp = SubResource("GradientTexture1D_vpiqr")
+hue_variation_min = -2.2351742e-08
+hue_variation_max = -2.2351742e-08
+
+[node name="sewerparticles" type="Node2D" unique_id=906569769]
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=2134647856]
+scale = Vector2(100, 100)
+amount = 1000
+lifetime = 5.41
+speed_scale = 0.35
+explosiveness = 0.06
+randomness = 0.51
+collision_base_size = 2.9
+process_material = SubResource("ParticleProcessMaterial_b2y1e")

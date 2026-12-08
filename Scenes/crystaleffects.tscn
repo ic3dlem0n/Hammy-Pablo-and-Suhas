@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c1vpo8ku51itc"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_12dkd"]
+particle_flag_disable_z = true
+emission_shape_scale = Vector3(10, 20, 10)
+emission_shape = 1
+emission_sphere_radius = 1.0
+spread = 180.0
+gravity = Vector3(0, 5, 1)
+color = Color(1, 0.5334494, 0.93093747, 1)
+hue_variation_min = -2.2351742e-08
+hue_variation_max = -2.2351742e-08
+
+[node name="cystaleffects" type="Node2D" unique_id=528838377]
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=169111014]
+process_material = SubResource("ParticleProcessMaterial_12dkd")

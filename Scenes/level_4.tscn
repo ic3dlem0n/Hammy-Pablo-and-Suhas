@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://d031kahwy30oa" path="res://Assets/Hammytileset1.png" id="1_kdkq3"]
 [ext_resource type="Texture2D" uid="uid://cp340lpi5yie4" path="res://Assets/Hammytileset2.png" id="2_wi344"]
 [ext_resource type="PackedScene" uid="uid://dhhardp8urq5k" path="res://Scenes/player.tscn" id="3_f6i20"]
+[ext_resource type="PackedScene" uid="uid://bnmkv3rw2filb" path="res://Scenes/antenemy.tscn" id="4_5a8oa"]
 [ext_resource type="PackedScene" uid="uid://cb8iejlvuo01a" path="res://Scenes/chest.tscn" id="4_wi344"]
 [ext_resource type="PackedScene" uid="uid://beawm4tgfwxg" path="res://Scenes/crystal.tscn" id="5_f6i20"]
 [ext_resource type="PackedScene" uid="uid://l6wc0nct0chs" path="res://Scenes/walnut.tscn" id="6_dvrgg"]
@@ -3413,6 +3414,24 @@ tile_set = SubResource("TileSet_yu7ey")
 tile_set = SubResource("TileSet_gi21v")
 
 [node name="Hamster" parent="." unique_id=176510818 instance=ExtResource("3_f6i20")]
+
+[node name="Antenemy" parent="." unique_id=965295574 instance=ExtResource("4_5a8oa")]
+position = Vector2(250, -58)
+
+[node name="Antenemy2" parent="." unique_id=78872042 instance=ExtResource("4_5a8oa")]
+position = Vector2(599, 17)
+
+[node name="Antenemy3" parent="." unique_id=1400931975 instance=ExtResource("4_5a8oa")]
+position = Vector2(644, 1836)
+
+[node name="Antenemy4" parent="." unique_id=1490626273 instance=ExtResource("4_5a8oa")]
+position = Vector2(-280, 1324)
+
+[node name="Antenemy5" parent="." unique_id=396561942 instance=ExtResource("4_5a8oa")]
+position = Vector2(-815, 1869)
+
+[node name="Antenemy6" parent="." unique_id=922762341 instance=ExtResource("4_5a8oa")]
+position = Vector2(-1168, 2247)
 
 [node name="chest" parent="." unique_id=545185227 node_paths=PackedStringArray("crystal") instance=ExtResource("4_wi344")]
 position = Vector2(-1454, 1974)
