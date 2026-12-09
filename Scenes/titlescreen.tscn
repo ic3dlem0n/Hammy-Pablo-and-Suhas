@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://dvgtekr3rw84r" path="res://Assets/quitbuttonup.png" id="5_qr3m1"]
 [ext_resource type="Texture2D" uid="uid://cvypxpdahb0tt" path="res://Assets/quitbuttonp.png" id="6_ghb0b"]
 [ext_resource type="Texture2D" uid="uid://dxl2o1evgvo37" path="res://Assets/hamster_cycles.png" id="8_j0nra"]
+[ext_resource type="AudioStream" uid="uid://c0fem4hq64uhr" path="res://Assets/705441__garuda1982__electric-guitar-loop-for-background-music.wav" id="9_sf6xc"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_sf6xc"]
 atlas = ExtResource("8_j0nra")
@@ -91,6 +92,9 @@ position = Vector2(301, 337)
 sprite_frames = SubResource("SpriteFrames_y85cb")
 animation = &"dance"
 autoplay = "dance"
+
+[node name="background music" type="AudioStreamPlayer2D" parent="." unique_id=1915852063]
+stream = ExtResource("9_sf6xc")
 
 [connection signal="pressed" from="Control/play" to="." method="_on_play_pressed"]
 [connection signal="pressed" from="Control/quit" to="." method="_on_quit_pressed"]

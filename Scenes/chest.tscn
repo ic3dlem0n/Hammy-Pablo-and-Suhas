@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dn6gg14avyer5" path="res://Scripts/chest.gd" id="1_cjfl1"]
 [ext_resource type="Texture2D" uid="uid://bv3k6g2ymppi7" path="res://Assets/tempchest.png" id="1_lyb87"]
+[ext_resource type="AudioStream" uid="uid://fhk1icwbr8g7" path="res://Assets/771164__steprock__treasure-chest-open.mp3" id="3_bagqn"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_bagqn"]
 atlas = ExtResource("1_lyb87")
@@ -62,6 +63,9 @@ position = Vector2(52, 40)
 scale = Vector2(0.093750015, 0.09375003)
 color = Color(0.49648762, 0.40809083, 0.052705064, 1)
 texture = SubResource("GradientTexture2D_w7rvw")
+
+[node name="chest sound" type="AudioStreamPlayer" parent="." unique_id=2085698706]
+stream = ExtResource("3_bagqn")
 
 [connection signal="body_entered" from="chestArea" to="." method="_on_chest_area_body_entered"]
 [connection signal="body_exited" from="chestArea" to="." method="_on_chest_area_body_exited"]
