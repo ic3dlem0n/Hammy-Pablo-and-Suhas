@@ -1,8 +1,8 @@
+AudioStreamPlayer
+AudioStreamPlayer2D
 ColorRect
 CanvasLayer
 PointLight2D
-AudioStreamPlayer2D
-AudioStreamPlayer
 GPUParticles2D
 AnimatedSprite2D
 CharacterBody2D
@@ -12,4 +12,3 @@ Area2D
 Sprite2D
 TextureButton
 Control
-TextureRect

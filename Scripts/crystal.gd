@@ -17,7 +17,7 @@ func _on_crystal_area_body_entered(body: Node2D) -> void:
 			portal.open_portal()
 		await play_portal_flash()
 		queue_free()
-
+#plays the shader for the crystal when collected to turn on the portal
 func play_portal_flash() -> void:
 	flash_rect.material.set_shader_parameter("intensity", 0.5)
 	var tween := create_tween()
