@@ -1,5 +1,5 @@
 res://Scenes/antenemy.tscn::cd4369c83d5b53a9cdcf52c3cec5efdc::1796781659::res://.godot/exported/133200997/export-1f3085d60f62cb81f52310e84e93fb58-antenemy.scn
-res://Scenes/chest.tscn::6d486d179f607b5cdef08c507fdf1cd5::1796783280::res://.godot/exported/133200997/export-e30e10d751ba5c8c7c54b5d47a99e76f-chest.scn
+res://Scenes/chest.tscn::0c15045c8aa1d1798ae17870ffb586b2::1796802999::res://.godot/exported/133200997/export-e30e10d751ba5c8c7c54b5d47a99e76f-chest.scn
 res://Scenes/crystal.tscn::e9add1c5b1f42141dbee57759a5ce87b::1796783280::res://.godot/exported/133200997/export-ff28f51d91ce816758272e09b43ec496-crystal.scn
 res://Scenes/crystaleffects.tscn::9f71aa7a96639abc225307bc622c5ef9::1796781659::res://.godot/exported/133200997/export-26f6310620db5c26c2636f2c2249acc4-crystaleffects.scn
 res://Scenes/Enemy.tscn::c1bcd38706396d0a6bd86ab579437cb6::1796781659::res://.godot/exported/133200997/export-b62ce0eb0da9366804eacfbf851dbe37-Enemy.scn
@@ -13,5 +13,5 @@ res://Scenes/level_7.tscn::946786d1961de7430882daf862f53fcf::1796781659::res://.
 res://Scenes/player.tscn::e157881918d7ecda8f01d66b122822de::1796783280::res://.godot/exported/133200997/export-1753c997600d68ab5d20ae99fddb15c6-player.scn
 res://Scenes/portal.tscn::32019c0fe39cc56da86a0a7b848e9002::1796783280::res://.godot/exported/133200997/export-e6aa7fcb2e43d6395eac3a8bf41ce62d-portal.scn
 res://Scenes/sewerparticles.tscn::a0668cc22f9ab5934939aef39a003201::1796781659::res://.godot/exported/133200997/export-a9d9ba0036c2364e6c10984fbdda80a5-sewerparticles.scn
-res://Scenes/titlescreen.tscn::668f79cc984fa83f20126a4acfe25b6d::1796781494::res://.godot/exported/133200997/export-2b111cf2fa101164c94bb49900445188-titlescreen.scn
+res://Scenes/titlescreen.tscn::47b35253c0b43128303c25a9a3d4ac63::1796802506::res://.godot/exported/133200997/export-2b111cf2fa101164c94bb49900445188-titlescreen.scn
 res://Scenes/walnut.tscn::5f456fd81cc9e8e4ca440904a26d5d06::1796783280::res://.godot/exported/133200997/export-1787292be0fded575a9f31258a66fbf5-walnut.scn
