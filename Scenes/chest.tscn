@@ -33,6 +33,14 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4jgd3"]
 size = Vector2(15, 13)
 
+[sub_resource type="Gradient" id="Gradient_cjfl1"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_w7rvw"]
+gradient = SubResource("Gradient_cjfl1")
+fill = 1
+fill_from = Vector2(0.4695652, 0.4978261)
+
 [node name="chestNode" type="Node2D" unique_id=545185227]
 script = ExtResource("1_cjfl1")
 
@@ -48,6 +56,12 @@ autoplay = "close"
 [node name="Chest Shape" type="CollisionShape2D" parent="chestArea" unique_id=620668124]
 position = Vector2(52.5, 40.5)
 shape = SubResource("RectangleShape2D_4jgd3")
+
+[node name="chest light" type="PointLight2D" parent="." unique_id=557357665]
+position = Vector2(52, 40)
+scale = Vector2(0.093750015, 0.09375003)
+color = Color(0.49648762, 0.40809083, 0.052705064, 1)
+texture = SubResource("GradientTexture2D_w7rvw")
 
 [connection signal="body_entered" from="chestArea" to="." method="_on_chest_area_body_entered"]
 [connection signal="body_exited" from="chestArea" to="." method="_on_chest_area_body_exited"]

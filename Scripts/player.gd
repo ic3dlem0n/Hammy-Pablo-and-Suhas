@@ -6,6 +6,7 @@ class_name Player
 @export var deceleration: float = 0.2
 @export var fart_distance: float = 20.0
 
+@onready var sound: AudioStreamPlayer = $"player/fart sound"
 @onready var character: AnimatedSprite2D = $player
 @onready var fart: Sprite2D = $FartNode/FartArea/Fart
 @onready var area: Area2D = $FartNode/FartArea
@@ -21,7 +22,7 @@ func _ready() -> void:
 func _physics_process(_delta: float) -> void:
 	get_input()
 	update_animations()
-
+#records keyboard inputs when keys pressed
 func get_input() -> void:
 	if Input.is_action_pressed("d"):
 		velocity.x = lerp(velocity.x, speed, acceleration)
@@ -43,7 +44,7 @@ func get_input() -> void:
 		do_fart()
 
 	move_and_slide()
-
+#updates player animations 
 func update_animations() -> void:
 	if velocity.length() < 5.0:
 		character.stop()
@@ -68,6 +69,8 @@ func do_fart() -> void:
 
 	fart.visible = true
 	area.monitoring = true
+	sound.play()
+	await sound.finished
 	await get_tree().create_timer(0.35).timeout
 	fart.visible = false
 	area.monitoring = false

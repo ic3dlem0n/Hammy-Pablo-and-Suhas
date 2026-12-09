@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c3f8465lw616m" path="res://Scripts/crystal.gd" id="1_vacj6"]
 [ext_resource type="Texture2D" uid="uid://xex3s7o64qbm" path="res://Assets/crystal.png" id="2_mfrgv"]
+[ext_resource type="Shader" uid="uid://c2mte00cxtgou" path="res://Scripts/crystal.gdshader" id="3_mfrgv"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_y85cb"]
 radius = 12.0
@@ -26,6 +27,13 @@ color_initial_ramp = SubResource("GradientTexture1D_546p8")
 hue_variation_min = -2.2351742e-08
 hue_variation_max = -2.2351742e-08
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_y85cb"]
+shader = ExtResource("3_mfrgv")
+shader_parameter/flash_color = Color(0.68, 0.18, 1, 1)
+shader_parameter/intensity = 0.0
+shader_parameter/vignette_strength = 0.65
+shader_parameter/pulse_speed = 14.0
+
 [node name="crystal" type="Node2D" unique_id=1317868229]
 script = ExtResource("1_vacj6")
 
@@ -47,5 +55,16 @@ lifetime = 1.95
 speed_scale = 0.63
 randomness = 0.23
 process_material = SubResource("ParticleProcessMaterial_mfrgv")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1420406467]
+
+[node name="PurpleFlashRect" type="ColorRect" parent="CanvasLayer" unique_id=162871326]
+material = SubResource("ShaderMaterial_y85cb")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 
 [connection signal="body_entered" from="crystalArea" to="." method="_on_crystal_area_body_entered"]

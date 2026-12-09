@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dlgh5fqbqt22s" path="res://Scripts/player.gd" id="1_cvnsp"]
 [ext_resource type="Texture2D" uid="uid://dxl2o1evgvo37" path="res://Assets/hamster_cycles.png" id="1_v0iea"]
 [ext_resource type="Texture2D" uid="uid://wu5oylg4xik5" path="res://Assets/fartcloud.png" id="3_6t5aa"]
+[ext_resource type="AudioStream" uid="uid://md1gbhvjrxa7" path="res://Assets/195798__lapacipi__fart1.wav" id="3_vgqql"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_12dkd"]
 radius = 11.0
@@ -123,13 +124,14 @@ animations = [{
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_y85cb"]
-radius = 16.03122
+radius = 37.01351
 
 [node name="Hamster" type="CharacterBody2D" unique_id=176510818]
 collision_mask = 3
 script = ExtResource("1_cvnsp")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1164174568]
+visible = false
 shape = SubResource("CapsuleShape2D_12dkd")
 
 [node name="player" type="AnimatedSprite2D" parent="." unique_id=1976468137]
@@ -139,6 +141,9 @@ animation = &"walk_cycle"
 autoplay = "idle"
 frame = 1
 frame_progress = 0.17669965
+
+[node name="fart sound" type="AudioStreamPlayer" parent="player" unique_id=385569983]
+stream = ExtResource("3_vgqql")
 
 [node name="FartNode" type="Node2D" parent="." unique_id=1373882301]
 

@@ -1,5 +1,0 @@
-[gd_scene format=3 uid="uid://cmmjpfp1oc723"]
-
-[node name="LEVEL_4" type="Node2D" unique_id=2146490905]
-
-[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1355162643]

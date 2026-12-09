@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://l6wc0nct0chs"]
 
 [ext_resource type="Texture2D" uid="uid://bvwr8imsd4a1b" path="res://Assets/Walnut.png" id="1_jarww"]
-[ext_resource type="Script" path="res://Scripts/walnut.gd" id="2_walnut"]
+[ext_resource type="Script" uid="uid://s17sgj1tra4b" path="res://Scripts/walnut.gd" id="2_walnut"]
+[ext_resource type="AudioStream" uid="uid://csnp3wkshdcym" path="res://Assets/242501__gabrielaraujo__powerupsuccess.wav" id="3_x804d"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yu7ey"]
 radius = 4.0
@@ -20,3 +21,6 @@ texture = ExtResource("1_jarww")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1804476748]
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_yu7ey")
+
+[node name="walnut sound" type="AudioStreamPlayer" parent="." unique_id=835293656]
+stream = ExtResource("3_x804d")
