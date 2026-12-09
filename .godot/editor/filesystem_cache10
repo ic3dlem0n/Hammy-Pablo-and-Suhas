@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796803377
+::res://::1796803706
 ::res://Artfiles/::1796781659
 ::res://Assets/::1796802974
 195798__lapacipi__fart1.wav::AudioStreamWAV::850048677797772148::1796783280::1796783280::1::::<><><>0<>0<>480e63c7729f4287cec87224fa6e66c4<>res://.godot/imported/195798__lapacipi__fart1.wav-5a57c0cccd9e233a3f6469b5fa4b3e18.sample::
@@ -27,6 +27,11 @@ slimeyyanimsheety.png::CompressedTexture2D::5455604044237730628::1796781659::179
 tempchest.png::CompressedTexture2D::3918851864701084772::1796029853::1796029853::1::::<><><>0<>0<>cf2fd244138d4d07bb637cb93f96eee7<>res://.godot/imported/tempchest.png-dbe6de21c621b27ae7ce522eb38d3908.ctex::
 titlecard.png::CompressedTexture2D::7512251110457841128::1796029853::1796029853::1::::<><><>0<>0<>e840a5e4d4f0b5e442c0c3b4078d86b3<>res://.godot/imported/titlecard.png-33c9e40d460416440d26434844d3274b.ctex::
 Walnut.png::CompressedTexture2D::3906894270304429133::1796248285::1796171157::1::::<><><>0<>0<>f38299fb9013331f05a802d5147105b2<>res://.godot/imported/Walnut.png-13e82ace530630c562534ea93331aa51.ctex::
+::res://export/::1796803695
+export_presets.cfg::TextFile::-1::1796803623::0::1::::<><><>0<>0<><>::
+Hammy.apple-touch-icon.png::CompressedTexture2D::3739293373341743221::1796803622::1796803710::1::::<><><>0<>0<>44879a78d436e9090ffd4738aff8a3ec<>res://.godot/imported/Hammy.apple-touch-icon.png-e9d773b31e21f8ba600f1a5fb995f62b.ctex::
+Hammy.icon.png::CompressedTexture2D::7133117784262240432::1796803622::1796803710::1::::<><><>0<>0<>fc22b9ca6d3a7fde141977bf7e8be465<>res://.godot/imported/Hammy.icon.png-f0d340fa9fb9a86a3592ba85ab006b30.ctex::
+Hammy.png::CompressedTexture2D::7854044957743582347::1796803622::1796803710::1::::<><><>0<>0<>90e03fda0fa8906d6a68bba939e4ebef<>res://.godot/imported/Hammy.png-7715965ed3f0ccdcf745d2c318184eb1.ctex::
 ::res://Scenes/::1796802999
 antenemy.tscn::PackedScene::3324294353587252463::1796781659::0::1::::<><><>0<>0<><>::uid://8i8uquolodus::::res://Assets/antenemy.png<>uid://dsmi7d50dqcoc::::res://Scripts/antenemy.gd
 chest.tscn::PackedScene::4911648046710408936::1796802999::0::1::::<><><>0<>0<><>::uid://dn6gg14avyer5::::res://Scripts/chest.gd<>uid://bv3k6g2ymppi7::::res://Assets/tempchest.png<>uid://fhk1icwbr8g7::::res://Assets/771164__steprock__treasure-chest-open.mp3
@@ -45,14 +50,14 @@ portal.tscn::PackedScene::4411095264231055243::1796783280::0::1::::<><><>0<>0<><
 sewerparticles.tscn::PackedScene::53425517762655296::1796781659::0::1::::<><><>0<>0<><>::
 titlescreen.tscn::PackedScene::1435424233320148137::1796802506::0::1::::<><><>0<>0<><>::uid://dldpcpn4p6gih::::res://Assets/mainbackground.png<>uid://q8xqslq7blk4::::res://Scripts/titlescreen.gd<>uid://dfa8xcbmw4a77::::res://Assets/titlecard.png<>uid://bgarqaxn16cna::::res://Assets/playbuttonup.png<>uid://bnw50bu0t34cj::::res://Assets/playbuttonp.png<>uid://dvgtekr3rw84r::::res://Assets/quitbuttonup.png<>uid://cvypxpdahb0tt::::res://Assets/quitbuttonp.png<>uid://dxl2o1evgvo37::::res://Assets/hamster_cycles.png<>uid://c0fem4hq64uhr::::res://Assets/705441__garuda1982__electric-guitar-loop-for-background-music.wav
 walnut.tscn::PackedScene::837413669106338688::1796783280::0::1::::<><><>0<>0<><>::uid://bvwr8imsd4a1b::::res://Assets/Walnut.png<>uid://s17sgj1tra4b::::res://Scripts/walnut.gd<>uid://csnp3wkshdcym::::res://Assets/242501__gabrielaraujo__powerupsuccess.wav
-::res://Scripts/::1796803145
+::res://Scripts/::1796803452
 antenemy.gd::GDScript::8447976856014400950::1796781659::0::1::::<>CharacterBody2D<><>0<>0<><>::
 chest.gd::GDScript::8136089155905048768::1796803145::0::1::::<>Node2D<><>0<>0<><>::
-crystal.gd::GDScript::6750508001904368586::1796783280::0::1::::<>Node2D<><>0<>0<><>::
+crystal.gd::GDScript::6750508001904368586::1796803417::0::1::::<>Node2D<><>0<>0<><>::
 crystal.gdshader::Shader::6693874796526200976::1796802506::0::1::::<><><>0<>0<><>::
 enemy.gd::GDScript::1098112704981429646::1796781659::0::1::::<>CharacterBody2D<><>0<>0<><>::
 player.gd::GDScript::7944204477789747276::1796783280::0::1::::Player<>CharacterBody2D<><>0<>0<><>::
 portal.gd::GDScript::1373042974440283884::1796783280::0::1::::<>Node2D<><>0<>0<><>::
 titlescreen.gd::GDScript::1192571990811530853::1796802503::0::1::::<>Node2D<><>0<>0<><>::
-tracker.gd::GDScript::401487930720699848::1796781494::0::1::::<>Node<><>0<>0<><>::
+tracker.gd::GDScript::401487930720699848::1796803452::0::1::::<>Node<><>0<>0<><>::
 walnut.gd::GDScript::1319048425399673235::1796783280::0::1::::<>Node2D<><>0<>0<><>::
