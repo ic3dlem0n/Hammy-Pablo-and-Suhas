@@ -3233,7 +3233,7 @@ scale = Vector2(4, 4)
 crystal = NodePath("../crystal")
 
 [node name="crystal" parent="." unique_id=1317868229 node_paths=PackedStringArray("portal") instance=ExtResource("6_26dk1")]
-position = Vector2(87, 3854)
+position = Vector2(32, 3853)
 portal = NodePath("../portal")
 
 [node name="portal" parent="." unique_id=1779306824 instance=ExtResource("8_02esc")]
